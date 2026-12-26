@@ -1,0 +1,9 @@
+bank.db
+ps99_outbox.jsonl
+ps99_sender_config.json
+ps99_sender_state.json
+ps99_sender.lock
+*.png
+*.pyc
+__pycache__/
+.env
